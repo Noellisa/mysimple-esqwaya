@@ -4,7 +4,7 @@
 
 My Simple Esqwaya (*Esq. — the title for lawyers + making it simple*) helps law students move beyond rote memorisation by giving them a structured, visual, and gamified way to study case law — organised by subject, connected by principle, and tested through quizzes.
 
-> Built as a prototype at the Lovable AI Hackathon · Foundation for a Final Year Project
+> Built as a prototype at the Lovable AI Hackathon 
 
 🔗 **Live Demo**: [mysimpleesqwaya.lovable.app](https://mysimpleesqwaya.lovable.app)
 
